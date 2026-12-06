@@ -1,5 +1,9 @@
 # Hot Take
 
+[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/fmx951066688-rgb/makefun-hot-take/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/fmx951066688-rgb/makefun-hot-take/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+
 make.fun bounty: https://make.fun/bounty/u-pucuys-hot-take-adf310bb
 Prize: $2, 2 places. Deadline: 2026-12-07 11:00 CST (2026-12-07 03:00 UTC).
 
